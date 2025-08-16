@@ -1,0 +1,31 @@
+{
+  "searches": [
+    {
+      "name": "Monitor 27 4K",
+      "keywords_any": ["monitor"],
+      "must_have": ["27", "4k"],
+      "blacklist": ["defecto", "roto", "pantalla rota"],
+      "max_price": 50,
+      "cities": ["Elche"],
+      "radius_km": 15
+    },
+    {
+      "name": "Silla Oficina",
+      "keywords_any": ["silla", "oficina"],
+      "must_have": ["ergonómica"],
+      "blacklist": ["rota", "dañada", "defecto"],
+      "max_price": 30,
+      "cities": ["Alicante", "Elche"],
+      "radius_km": 10
+    },
+    {
+      "name": "Bicicleta",
+      "keywords_any": ["bicicleta", "bici"],
+      "must_have": ["montaña"],
+      "blacklist": ["roto", "defecto", "descompuesta"],
+      "max_price": 100,
+      "cities": ["Elche", "Orihuela"],
+      "radius_km": 20
+    }
+  ]
+}
